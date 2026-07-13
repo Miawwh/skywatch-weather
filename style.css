@@ -1,0 +1,64 @@
+.bg-Default {
+    background-color: rgb(0, 65, 161);
+}
+
+.bg-Clear {
+    background-color: #4A90E2;
+}
+
+.bg-Clouds {
+    background-color: #6C7A89;
+}
+
+.bg-Rain {
+    background-color: #2C5282;
+}
+
+.bg-Drizzle {
+    background-color: #5A8FB5;
+}
+
+.bg-Thunderstorm {
+    background-color: #4C3A72;
+}
+
+.bg-Snow {
+    background-color: #DCEAF7;
+}
+
+.bg-Mist {
+    background-color: #95A5A6;
+}
+
+.bg-Fog {
+    background-color: #7F8C8D;
+}
+
+.bg-Haze {
+    background-color: #A89F91;
+}
+
+.bg-Smoke {
+    background-color: #616A6B;
+}
+
+.bg-Dust {
+    background-color: #C2A878;
+}
+
+.bg-Sand {
+    background-color: #D9C7A3;
+}
+
+.bg-Ash {
+    background-color: #555555;
+}
+
+.bg-Squall {
+    background-color: #547AA5;
+}
+
+.bg-Tornado {
+    background-color: #434343;
+}
+

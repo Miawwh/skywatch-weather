@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="bg-dark">
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="text-center mb-4">
+            <h1 class="fw-bold text-primary">
+              <i class="bi bi-cloud-sun-fill me-2"></i>Weather Info
+            </h1>
+            <p class="text-light">
+              Find out the current weather conditions with 3 easy methods
+            </p>
+          </div>
+
+          <div class="card shadow-sm border-0 mb-4">
+            <div class="card-body p-4">
+              <h5 class="card-title fw-semibold mb-2">
+                <i class="bi bi-search me-2 text-secondary"></i>1. Search by City Name
+              </h5>
+              <div class="input-group mb-4">
+                <input
+                  type="text"
+                  id="input-location"
+                  class="form-control"
+                  placeholder="Enter city name (e.g., London, New York)..."
+                  list="state-options"
+                />
+                <datalist id="state-options"></datalist>
+                <button class="btn btn-primary" type="button" id="searchButton">
+                  Search Weather
+                </button>
+              </div>
+
+              <hr class="my-4 text-muted" />
+
+              <h5 class="card-title fw-semibold mb-2">
+                <i class="bi bi-geo-alt-fill me-2 text-danger"></i>2. Use Current Location
+              </h5>
+              <p class="text-muted small">
+                Get the most accurate weather data based on your device's GPS.
+              </p>
+              <button
+                class="btn btn-outline-danger w-100 mb-4"
+                type="button"
+                id="btn-geo-location"
+              >
+                <i class="bi bi-crosshair me-2"></i>Allow & Detect My Location
+              </button>
+
+              <hr class="my-4 text-muted" />
+
+              <h5 class="card-title fw-semibold mb-1">
+                <i class="bi bi-compass me-2 text-success"></i>3. Search by Coordinates
+              </h5>
+              <div class="bg-light p-2 rounded mb-3">
+                <span class="text-muted small">
+                  <i class="bi bi-info-circle me-1"></i>Not sure about the
+                  coordinates? You can check via
+                  <a
+                    href="https://www.latlong.net/"
+                    target="_blank"
+                    class="fw-medium text-decoration-none"
+                    >LatLong.net</a
+                  >
+                  or Google Maps.
+                </span>
+              </div>
+
+              <div class="row g-2">
+                <div class="col-sm-6">
+                  <input
+                    type="number"
+                    step="any"
+                    id="input-lat"
+                    class="form-control"
+                    placeholder="Latitude"
+                  />
+                </div>
+                <div class="col-sm-6">
+                  <input
+                    type="number"
+                    step="any"
+                    id="input-lon"
+                    class="form-control"
+                    placeholder="Longitude"
+                  />
+                </div>
+                <div class="col-12 mt-2">
+                  <button
+                    class="btn btn-success w-100"
+                    type="button"
+                    id="btn-search-coord"
+                  >
+                    Search Coordinates
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card shadow-lg border-0 text-white" id="weather-result">
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
